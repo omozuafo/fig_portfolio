@@ -1,0 +1,176 @@
+[
+  {
+    "id": "ecommerce-transformation",
+    "title": "E-commerce Platform Transformation",
+    "client": "TechMart Solutions",
+    "industry": "Retail",
+    "category": "E-commerce",
+    "duration": "6 months",
+    "team": "8 developers",
+    "image": "assets/img/case-studies/ecommerce-transformation.jpg",
+    "thumbnail": "assets/img/case-studies/thumbs/ecommerce-transformation-thumb.jpg",
+    "challenge": "TechMart Solutions needed to modernize their legacy e-commerce platform to handle increased traffic and provide a better user experience. The existing system was slow, difficult to maintain, and couldn't scale with their growing business needs.",
+    "solution": "We rebuilt their entire e-commerce platform using FigureWeb, implementing a modern microservices architecture with real-time inventory management, advanced search capabilities, and personalized product recommendations.",
+    "outcome": "The new platform resulted in a 150% increase in conversion rates, 60% faster page load times, and 200% improvement in mobile user engagement. The client saw a 40% increase in revenue within the first quarter after launch.",
+    "technologies": ["FigureWeb", "React", "Node.js", "MongoDB", "Redis", "AWS"],
+    "metrics": {
+      "conversionIncrease": "150%",
+      "performanceImprovement": "60%",
+      "revenueGrowth": "40%",
+      "userEngagement": "200%"
+    },
+    "testimonial": {
+      "quote": "FigureAid transformed our business completely. The new platform not only looks amazing but performs incredibly well. Our customers love the new experience, and our sales have skyrocketed.",
+      "author": "Sarah Johnson",
+      "position": "CEO, TechMart Solutions",
+      "avatar": "assets/img/testimonials/sarah-johnson.jpg"
+    },
+    "featured": true,
+    "tags": ["e-commerce", "modernization", "performance", "scalability"]
+  },
+  {
+    "id": "educational-ai-implementation",
+    "title": "AI-Powered Learning Platform",
+    "client": "EduTech Academy",
+    "industry": "Education",
+    "category": "EdTech",
+    "duration": "8 months",
+    "team": "12 specialists",
+    "image": "assets/img/case-studies/educational-ai.jpg",
+    "thumbnail": "assets/img/case-studies/thumbs/educational-ai-thumb.jpg",
+    "challenge": "EduTech Academy wanted to create a personalized learning experience for their 50,000+ students. They needed an AI system that could adapt to individual learning styles and provide real-time feedback to both students and instructors.",
+    "solution": "We implemented TeacherAI to create personalized learning paths, automated assessment systems, and intelligent tutoring capabilities. The platform analyzes student performance in real-time and adjusts content difficulty and teaching methods accordingly.",
+    "outcome": "Student engagement increased by 180%, completion rates improved by 85%, and instructor efficiency increased by 120%. The platform now serves over 75,000 students with 95% satisfaction rates.",
+    "technologies": ["TeacherAI", "Python", "TensorFlow", "React Native", "PostgreSQL", "Docker"],
+    "metrics": {
+      "engagementIncrease": "180%",
+      "completionImprovement": "85%",
+      "instructorEfficiency": "120%",
+      "satisfactionRate": "95%"
+    },
+    "testimonial": {
+      "quote": "The AI-powered features have revolutionized how we deliver education. Our students are more engaged than ever, and our instructors can focus on what they do best - teaching.",
+      "author": "Dr. Michael Chen",
+      "position": "Director of Technology, EduTech Academy",
+      "avatar": "assets/img/testimonials/michael-chen.jpg"
+    },
+    "featured": true,
+    "tags": ["ai", "education", "personalization", "machine-learning"]
+  },
+  {
+    "id": "api-ecosystem-development",
+    "title": "Enterprise API Ecosystem",
+    "client": "FinanceFlow Corp",
+    "industry": "Financial Services",
+    "category": "API Development",
+    "duration": "10 months",
+    "team": "15 engineers",
+    "image": "assets/img/case-studies/api-ecosystem.jpg",
+    "thumbnail": "assets/img/case-studies/thumbs/api-ecosystem-thumb.jpg",
+    "challenge": "FinanceFlow Corp needed to modernize their legacy systems and create a unified API ecosystem to support their growing fintech partnerships. They required secure, scalable APIs with comprehensive documentation and testing capabilities.",
+    "solution": "Using Rest7, we designed and implemented a comprehensive API ecosystem with over 200 endpoints, automated testing suites, interactive documentation, and robust security measures. The platform includes real-time monitoring and analytics.",
+    "outcome": "The new API ecosystem reduced integration time for partners by 70%, improved system reliability to 99.9% uptime, and enabled the company to onboard 50+ new fintech partners. Development velocity increased by 90%.",
+    "technologies": ["Rest7", "Node.js", "Express", "PostgreSQL", "Redis", "Docker", "Kubernetes"],
+    "metrics": {
+      "integrationTimeReduction": "70%",
+      "uptime": "99.9%",
+      "newPartners": "50+",
+      "developmentVelocity": "90%"
+    },
+    "testimonial": {
+      "quote": "Rest7 enabled us to build a world-class API ecosystem that our partners love to work with. The documentation and testing tools have made integration seamless for everyone.",
+      "author": "Jennifer Martinez",
+      "position": "CTO, FinanceFlow Corp",
+      "avatar": "assets/img/testimonials/jennifer-martinez.jpg"
+    },
+    "featured": true,
+    "tags": ["api", "fintech", "integration", "scalability"]
+  },
+  {
+    "id": "healthcare-data-platform",
+    "title": "Healthcare Data Analytics Platform",
+    "client": "MedTech Innovations",
+    "industry": "Healthcare",
+    "category": "Data Analytics",
+    "duration": "12 months",
+    "team": "20 specialists",
+    "image": "assets/img/case-studies/healthcare-data.jpg",
+    "thumbnail": "assets/img/case-studies/thumbs/healthcare-data-thumb.jpg",
+    "challenge": "MedTech Innovations needed to process and analyze massive amounts of healthcare data from multiple sources while ensuring HIPAA compliance and providing real-time insights to healthcare providers.",
+    "solution": "We developed a comprehensive data analytics platform using DataFlow that processes over 10 million patient records daily, provides real-time dashboards for healthcare providers, and includes predictive analytics for patient outcomes.",
+    "outcome": "The platform improved diagnostic accuracy by 25%, reduced patient wait times by 40%, and helped identify potential health risks 30% earlier. It now serves 200+ healthcare facilities across the region.",
+    "technologies": ["DataFlow", "Apache Kafka", "Spark", "Elasticsearch", "Python", "Kubernetes"],
+    "metrics": {
+      "diagnosticAccuracy": "25%",
+      "waitTimeReduction": "40%",
+      "earlyDetection": "30%",
+      "facilitiesServed": "200+"
+    },
+    "testimonial": {
+      "quote": "This platform has transformed how we deliver healthcare. The insights we get help us provide better care to our patients and make more informed decisions.",
+      "author": "Dr. Amanda Rodriguez",
+      "position": "Chief Medical Officer, MedTech Innovations",
+      "avatar": "assets/img/testimonials/amanda-rodriguez.jpg"
+    },
+    "featured": false,
+    "tags": ["healthcare", "data-analytics", "compliance", "predictive-analytics"]
+  },
+  {
+    "id": "startup-mvp-development",
+    "title": "Rapid MVP Development for Startup",
+    "client": "GreenTech Startup",
+    "industry": "Clean Technology",
+    "category": "MVP Development",
+    "duration": "3 months",
+    "team": "6 developers",
+    "image": "assets/img/case-studies/startup-mvp.jpg",
+    "thumbnail": "assets/img/case-studies/thumbs/startup-mvp-thumb.jpg",
+    "challenge": "GreenTech Startup needed to quickly develop and launch an MVP for their sustainable energy management platform to secure Series A funding. They had a tight timeline and limited budget.",
+    "solution": "We used our Future MVPs methodology to rapidly prototype and develop a functional MVP with core features including energy monitoring, optimization recommendations, and user dashboards. The platform was built using modern, scalable technologies.",
+    "outcome": "The MVP was delivered on time and helped the startup secure $5M in Series A funding. The platform gained 1,000+ beta users within the first month and received positive feedback from investors and customers.",
+    "technologies": ["React", "Node.js", "MongoDB", "Chart.js", "AWS", "Docker"],
+    "metrics": {
+      "fundingSecured": "$5M",
+      "betaUsers": "1,000+",
+      "deliveryTime": "On schedule",
+      "investorSatisfaction": "95%"
+    },
+    "testimonial": {
+      "quote": "FigureAid helped us turn our vision into reality in record time. Their expertise and agile approach were crucial in securing our funding and launching successfully.",
+      "author": "Alex Thompson",
+      "position": "Founder & CEO, GreenTech Startup",
+      "avatar": "assets/img/testimonials/alex-thompson.jpg"
+    },
+    "featured": false,
+    "tags": ["mvp", "startup", "clean-tech", "rapid-development"]
+  },
+  {
+    "id": "enterprise-cloud-migration",
+    "title": "Enterprise Cloud Migration",
+    "client": "Global Manufacturing Inc",
+    "industry": "Manufacturing",
+    "category": "Cloud Infrastructure",
+    "duration": "14 months",
+    "team": "25 engineers",
+    "image": "assets/img/case-studies/cloud-migration.jpg",
+    "thumbnail": "assets/img/case-studies/thumbs/cloud-migration-thumb.jpg",
+    "challenge": "Global Manufacturing Inc needed to migrate their entire on-premises infrastructure to the cloud while maintaining 24/7 operations across 50+ manufacturing facilities worldwide. Zero downtime was critical.",
+    "solution": "We implemented a phased cloud migration strategy using CloudOps, moving workloads systematically while maintaining redundancy. The solution included automated scaling, disaster recovery, and comprehensive monitoring.",
+    "outcome": "Successfully migrated 500+ applications with zero downtime, reduced infrastructure costs by 45%, improved system performance by 80%, and enhanced security posture. The company now operates a fully cloud-native infrastructure.",
+    "technologies": ["CloudOps", "AWS", "Kubernetes", "Terraform", "Prometheus", "Grafana"],
+    "metrics": {
+      "costReduction": "45%",
+      "performanceImprovement": "80%",
+      "downtime": "0 minutes",
+      "applicationsMigrated": "500+"
+    },
+    "testimonial": {
+      "quote": "The cloud migration was flawless. FigureAid's expertise ensured we maintained operations while modernizing our entire infrastructure. The cost savings and performance improvements exceeded our expectations.",
+      "author": "Robert Kim",
+      "position": "VP of IT Operations, Global Manufacturing Inc",
+      "avatar": "assets/img/testimonials/robert-kim.jpg"
+    },
+    "featured": false,
+    "tags": ["cloud-migration", "enterprise", "infrastructure", "zero-downtime"]
+  }
+]

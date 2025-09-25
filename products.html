@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - FigureAid Ltd</title>
+    <meta name="description" content="Explore FigureAid's innovative digital products including FigureWeb, TeacherAI, Rest7, and Future MVPs. Discover solutions that transform businesses.">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://figureaid.com/products.html">
+    <meta property="og:title" content="Products - FigureAid Ltd">
+    <meta property="og:description" content="Explore FigureAid's innovative digital products including FigureWeb, TeacherAI, Rest7, and Future MVPs.">
+    <meta property="og:image" content="https://figureaid.com/assets/img/og-products.jpg">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://figureaid.com/products.html">
+    <meta property="twitter:title" content="Products - FigureAid Ltd">
+    <meta property="twitter:description" content="Explore FigureAid's innovative digital products including FigureWeb, TeacherAI, Rest7, and Future MVPs.">
+    <meta property="twitter:image" content="https://figureaid.com/assets/img/og-products.jpg">
+    
+    <!-- Canonical -->
+    <link rel="canonical" href="https://figureaid.com/products.html">
+    
+    <!-- Bootstrap 5.3 CSS -->
+     <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top" id="mainNavbar">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <i class="bi bi-hexagon-fill me-2"></i>FigureAid
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="products.html">Products</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="portfolio.html">Portfolio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="blog.html">Blog</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+                
+                <button id="themeToggle" class="btn btn-outline-secondary" aria-label="Toggle dark mode">
+                    <i class="bi bi-sun-fill" id="themeIcon"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- Hero Section -->
+    <section class="py-5" id="products-hero">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h1 class="display-4 fw-bold mb-4 reveal fade-up">Our Products</h1>
+                    <p class="lead mb-5 reveal fade-up">Discover our comprehensive suite of digital solutions designed to transform businesses and empower innovation across industries.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Filters and Search -->
+    <section class="py-3 bg-light" id="filters">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-8">
+                    <div class="d-flex flex-wrap gap-2" id="status-filters">
+                        <button class="btn btn-outline-primary active" data-filter="all">All Products</button>
+                        <button class="btn btn-outline-primary" data-filter="launched">Launched</button>
+                        <button class="btn btn-outline-primary" data-filter="mvp">MVP</button>
+                        <button class="btn btn-outline-primary" data-filter="upcoming">Upcoming</button>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="input-group">
+                        <span class="input-group-text"><i class="bi bi-search"></i></span>
+                        <input type="text" class="form-control" id="product-search" placeholder="Search products...">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Products Grid -->
+    <section class="py-5" id="products-grid-section">
+        <div class="container">
+            <div class="row" id="products-grid">
+                <!-- Products will be loaded dynamically -->
+            </div>
+            
+            <!-- No Results Message -->
+            <div class="row d-none" id="no-results">
+                <div class="col-12 text-center py-5">
+                    <i class="bi bi-search text-muted" style="font-size: 4rem;"></i>
+                    <h4 class="mt-3 text-muted">No products found</h4>
+                    <p class="text-muted">Try adjusting your search or filter criteria</p>
+                </div>
+            </div>
+            
+            <!-- Loading State -->
+            <div class="row" id="loading-state">
+                <div class="col-12 text-center py-5">
+                    <div class="spinner-border text-primary" role="status">
+                        <span class="visually-hidden">Loading...</span>
+                    </div>
+                    <p class="mt-3 text-muted">Loading products...</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- CTA Section -->
+    <section class="py-5 cta-section" id="cta">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h2 class="display-6 fw-bold mb-3 reveal fade-up">Ready to Get Started?</h2>
+                    <p class="lead mb-4 reveal fade-up">Explore our products and discover how they can transform your business</p>
+                    <div class="reveal fade-up">
+                        <a href="contact.html" class="btn btn-primary btn-lg me-3">Contact Sales</a>
+                        <a href="portfolio.html" class="btn btn-outline-light btn-lg">View Case Studies</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer class="footer py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h5 class="fw-bold mb-3">
+                        <i class="bi bi-hexagon-fill me-2"></i>FigureAid Ltd
+                    </h5>
+                    <p class="text-muted">Transforming ideas into digital reality through innovative solutions and cutting-edge technology.</p>
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/company/figuraid-ltdh/" class="me-3" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                        <a href="https://x.com/figurewebng?s=21" class="me-3" aria-label="X (formerly Twitter)"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#" class="me-3" aria-label="GitHub"><i class="bi bi-github"></i></a>
+                        <a href="#" aria-label="Email"><i class="bi bi-envelope"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h6 class="fw-bold mb-3">Quick Links</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="about.html" class="text-muted text-decoration-none">About</a></li>
+                        <li><a href="products.html" class="text-muted text-decoration-none">Products</a></li>
+                        <li><a href="portfolio.html" class="text-muted text-decoration-none">Portfolio</a></li>
+                        <li><a href="contact.html" class="text-muted text-decoration-none">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h6 class="fw-bold mb-3">Products</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="products/figureweb.html" class="text-muted text-decoration-none">FigureWeb</a></li>
+                        <li><a href="products/teacherai.html" class="text-muted text-decoration-none">TeacherAI</a></li>
+                        <li><a href="products/rest7.html" class="text-muted text-decoration-none">Rest7</a></li>
+                        <li><a href="products/future-mvps.html" class="text-muted text-decoration-none">Future MVPs</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h6 class="fw-bold mb-3">Resources</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="blog.html" class="text-muted text-decoration-none">Blog</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none">Documentation</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none">Support</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none">Sitemap</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h6 class="fw-bold mb-3">Legal</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-muted text-decoration-none">Privacy Policy</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none">Terms of Service</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none">Cookie Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="text-muted mb-0">&copy; <span id="currentYear"></span> FigureAid Ltd. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <small class="text-muted">Made with ❤️ for innovation</small>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+   <!-- Bootstrap 5.3 JS Bundle -->
+     <script src="assets/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+ 
+    <!-- Custom JS -->
+    <script src="assets/js/main.js"></script>
+    
+    <script>
+    // Products Page Specific JavaScript
+    class ProductsPageManager {
+        constructor() {
+            this.products = [];
+            this.filteredProducts = [];
+            this.currentFilter = 'all';
+            this.currentSearch = '';
+            this.init();
+        }
+
+        async init() {
+            try {
+                await this.loadProducts();
+                this.setupEventListeners();
+                this.renderProducts();
+                this.hideLoading();
+            } catch (error) {
+                console.error('Error initializing products page:', error);
+                this.showError();
+            }
+        }
+
+        async loadProducts() {
+            try {
+                const response = await fetch('assets/data/products.json');
+                if (!response.ok) throw new Error('Failed to load products');
+                this.products = await response.json();
+                this.filteredProducts = [...this.products];
+            } catch (error) {
+                // Fallback products if JSON fails to load
+                this.products = this.getFallbackProducts();
+                this.filteredProducts = [...this.products];
+            }
+        }
+
+        getFallbackProducts() {
+            return [
+                {
+                    id: 'figureweb',
+                    name: 'FigureWeb',
+                    shortDesc: 'Modern web development platform with advanced features and intuitive design tools',
+                    status: 'Launched',
+                    category: 'Web Development',
+                    tags: ['web', 'development', 'design'],
+                    icon: 'bi bi-globe',
+                    link: 'products/figureweb.html',
+                    pricing: { startingPrice: '$29/month' }
+                },
+                {
+                    id: 'teacherai',
+                    name: 'TeacherAI',
+                    shortDesc: 'AI-powered educational assistant that personalizes learning experiences',
+                    status: 'MVP',
+                    category: 'Education Technology',
+                    tags: ['ai', 'education', 'machine-learning'],
+                    icon: 'bi bi-robot',
+                    link: 'products/teacherai.html',
+                    pricing: { startingPrice: 'Free' }
+                },
+                {
+                    id: 'rest7',
+                    name: 'Rest7',
+                    shortDesc: 'Comprehensive RESTful API development and testing suite',
+                    status: 'Launched',
+                    category: 'Developer Tools',
+                    tags: ['api', 'rest', 'testing'],
+                    icon: 'bi bi-code-slash',
+                    link: 'products/rest7.html',
+                    pricing: { startingPrice: '$15/month' }
+                },
+                {
+                    id: 'future-mvps',
+                    name: 'Future MVPs',
+                    shortDesc: 'Upcoming innovative solutions currently in development',
+                    status: 'Upcoming',
+                    category: 'Innovation',
+                    tags: ['innovation', 'mvp', 'future'],
+                    icon: 'bi bi-lightbulb',
+                    link: 'products/future-mvps.html',
+                    pricing: { startingPrice: 'Coming Soon' }
+                }
+            ];
+        }
+
+        setupEventListeners() {
+            // Filter buttons
+            const filterButtons = document.querySelectorAll('[data-filter]');
+            filterButtons.forEach(button => {
+                button.addEventListener('click', (e) => {
+                    const filter = e.target.getAttribute('data-filter');
+                    this.setActiveFilter(e.target);
+                    this.filterProducts(filter);
+                });
+            });
+
+            // Search input
+            const searchInput = document.getElementById('product-search');
+            if (searchInput) {
+                searchInput.addEventListener('input', (e) => {
+                    this.searchProducts(e.target.value);
+                });
+            }
+        }
+
+        setActiveFilter(activeButton) {
+            document.querySelectorAll('[data-filter]').forEach(btn => {
+                btn.classList.remove('active');
+            });
+            activeButton.classList.add('active');
+        }
+
+        filterProducts(filter) {
+            this.currentFilter = filter;
+            this.applyFilters();
+        }
+
+        searchProducts(searchTerm) {
+            this.currentSearch = searchTerm.toLowerCase();
+            this.applyFilters();
+        }
+
+        applyFilters() {
+            let filtered = [...this.products];
+
+            // Apply status filter
+            if (this.currentFilter !== 'all') {
+                filtered = filtered.filter(product => 
+                    product.status.toLowerCase() === this.currentFilter
+                );
+            }
+
+            // Apply search filter
+            if (this.currentSearch) {
+                filtered = filtered.filter(product => 
+                    product.name.toLowerCase().includes(this.currentSearch) ||
+                    product.shortDesc.toLowerCase().includes(this.currentSearch) ||
+                    product.category.toLowerCase().includes(this.currentSearch) ||
+                    product.tags.some(tag => tag.toLowerCase().includes(this.currentSearch))
+                );
+            }
+
+            this.filteredProducts = filtered;
+            this.renderProducts();
+        }
+
+        renderProducts() {
+            const container = document.getElementById('products-grid');
+            const noResults = document.getElementById('no-results');
+
+            if (this.filteredProducts.length === 0) {
+                container.innerHTML = '';
+                noResults.classList.remove('d-none');
+                return;
+            }
+
+            noResults.classList.add('d-none');
+            
+            container.innerHTML = this.filteredProducts.map(product => `
+                <div class="col-lg-4 col-md-6 mb-4 product-card reveal fade-up">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <div class="product-icon">
+                                    <i class="${product.icon} text-primary" style="font-size: 2.5rem;"></i>
+                                </div>
+                                <span class="badge bg-${this.getStatusColor(product.status)}">${product.status}</span>
+                            </div>
+                            <h5 class="card-title fw-bold mb-3">${product.name}</h5>
+                            <p class="card-text text-muted mb-3">${product.shortDesc}</p>
+                            <div class="mb-3">
+                                <small class="text-muted fw-medium">Category: ${product.category}</small>
+                            </div>
+                            <div class="mb-3">
+                                ${product.tags.slice(0, 3).map(tag => 
+                                    `<span class="badge bg-light text-dark me-1">${tag}</span>`
+                                ).join('')}
+                            </div>
+                            <div class="mt-auto">
+                                <div class="mb-3">
+                                    <small class="text-muted">Starting at</small><br>
+                                    <strong class="text-primary">${product.pricing?.startingPrice || 'Contact Sales'}</strong>
+                                </div>
+                                <a href="${product.link}" class="btn btn-outline-primary w-100">Learn More</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+
+            // Re-observe new elements for animations
+            if (window.animationManager) {
+                window.animationManager.observeElements();
+            }
+        }
+
+        getStatusColor(status) {
+            switch (status.toLowerCase()) {
+                case 'launched': return 'success';
+                case 'mvp': return 'warning';
+                case 'upcoming': return 'info';
+                default: return 'secondary';
+            }
+        }
+
+        hideLoading() {
+            const loadingState = document.getElementById('loading-state');
+            if (loadingState) {
+                loadingState.style.display = 'none';
+            }
+        }
+
+        showError() {
+            const container = document.getElementById('products-grid');
+            const loadingState = document.getElementById('loading-state');
+            
+            if (loadingState) loadingState.style.display = 'none';
+            
+            container.innerHTML = `
+                <div class="col-12 text-center py-5">
+                    <i class="bi bi-exclamation-triangle text-warning" style="font-size: 4rem;"></i>
+                    <h4 class="mt-3 text-muted">Error Loading Products</h4>
+                    <p class="text-muted">Please try refreshing the page</p>
+                    <button class="btn btn-primary" onclick="location.reload()">Refresh Page</button>
+                </div>
+            `;
+        }
+    }
+
+    // Initialize when DOM is loaded
+    document.addEventListener('DOMContentLoaded', () => {
+        new ProductsPageManager();
+    });
+    </script>
+</body>
+</html>

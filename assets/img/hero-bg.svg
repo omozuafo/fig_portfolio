@@ -1,0 +1,26 @@
+<svg width="1200" height="600" viewBox="0 0 1200 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="gradient1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#6aa6ff;stop-opacity:0.1" />
+      <stop offset="100%" style="stop-color:#a78bfa;stop-opacity:0.05" />
+    </linearGradient>
+    <linearGradient id="gradient2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#a78bfa;stop-opacity:0.08" />
+      <stop offset="100%" style="stop-color:#60d394;stop-opacity:0.03" />
+    </linearGradient>
+    <linearGradient id="gradient3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#60d394;stop-opacity:0.06" />
+      <stop offset="100%" style="stop-color:#6aa6ff;stop-opacity:0.02" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1200" height="600" fill="transparent"/>
+  
+  <!-- Soft blob shapes -->
+  <ellipse cx="300" cy="150" rx="200" ry="120" fill="url(#gradient1)" transform="rotate(-15 300 150)"/>
+  <ellipse cx="900" cy="200" rx="180" ry="100" fill="url(#gradient2)" transform="rotate(25 900 200)"/>
+  <ellipse cx="600" cy="400" rx="160" ry="90" fill="url(#gradient3)" transform="rotate(-10 600 400)"/>
+  <ellipse cx="150" cy="450" rx="120" ry="80" fill="url(#gradient1)" transform="rotate(35 150 450)"/>
+  <ellipse cx="1050" cy="450" rx="140" ry="70" fill="url(#gradient2)" transform="rotate(-20 1050 450)"/>
+</svg>

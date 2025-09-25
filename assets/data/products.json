@@ -1,0 +1,206 @@
+[
+  {
+    "id": "figureweb",
+    "name": "FigureWeb",
+    "shortDesc": "Modern web development platform with advanced features and intuitive design tools",
+    "longDesc": "FigureWeb is a comprehensive web development platform that empowers developers and designers to create stunning, responsive websites with ease. Built with modern technologies and featuring an intuitive drag-and-drop interface, FigureWeb streamlines the entire web development process from concept to deployment.",
+    "status": "Launched",
+    "category": "Web Development",
+    "tags": ["web", "development", "design", "responsive", "cms"],
+    "icon": "bi bi-globe",
+    "image": "assets/img/products/figureweb-hero.jpg",
+    "link": "products/figureweb.html",
+    "externalLink": "https://figureweb.com",
+    "featured": true,
+    "features": [
+      "Drag-and-drop website builder",
+      "Responsive design templates",
+      "Advanced SEO optimization",
+      "E-commerce integration",
+      "Custom code injection",
+      "Real-time collaboration",
+      "Performance analytics",
+      "Multi-language support"
+    ],
+    "techStack": ["React", "Node.js", "MongoDB", "AWS"],
+    "pricing": {
+      "model": "Subscription",
+      "startingPrice": "$29/month"
+    },
+    "metrics": {
+      "users": "10,000+",
+      "websites": "50,000+",
+      "uptime": "99.9%"
+    }
+  },
+  {
+    "id": "teacherai",
+    "name": "TeacherAI",
+    "shortDesc": "AI-powered educational assistant that personalizes learning experiences for students",
+    "longDesc": "TeacherAI revolutionizes education by providing personalized AI tutoring and adaptive learning experiences. Our advanced machine learning algorithms analyze student performance and learning patterns to deliver customized educational content that maximizes learning outcomes.",
+    "status": "MVP",
+    "category": "Education Technology",
+    "tags": ["ai", "education", "machine-learning", "personalization", "tutoring"],
+    "icon": "bi bi-robot",
+    "image": "assets/img/products/teacherai-hero.jpg",
+    "link": "products/teacherai.html",
+    "externalLink": "https://teacherai.figureaid.com",
+    "featured": true,
+    "features": [
+      "Personalized learning paths",
+      "Real-time progress tracking",
+      "Adaptive questioning system",
+      "Multi-subject support",
+      "Gamification elements",
+      "Parent/teacher dashboards",
+      "Offline learning capabilities",
+      "Accessibility features"
+    ],
+    "techStack": ["Python", "TensorFlow", "React Native", "PostgreSQL"],
+    "pricing": {
+      "model": "Freemium",
+      "startingPrice": "Free (Premium $19/month)"
+    },
+    "metrics": {
+      "students": "5,000+",
+      "lessons": "100,000+",
+      "accuracy": "94%"
+    }
+  },
+  {
+    "id": "rest7",
+    "name": "Rest7",
+    "shortDesc": "Comprehensive RESTful API development and testing suite for modern applications",
+    "longDesc": "Rest7 is a powerful API development platform that simplifies the creation, testing, and documentation of RESTful APIs. With built-in testing tools, automatic documentation generation, and seamless integration capabilities, Rest7 accelerates API development workflows.",
+    "status": "Launched",
+    "category": "Developer Tools",
+    "tags": ["api", "rest", "testing", "documentation", "development"],
+    "icon": "bi bi-code-slash",
+    "image": "assets/img/products/rest7-hero.jpg",
+    "link": "products/rest7.html",
+    "externalLink": "https://rest7.dev",
+    "featured": true,
+    "features": [
+      "Visual API designer",
+      "Automated testing suite",
+      "Interactive documentation",
+      "Mock server generation",
+      "Team collaboration tools",
+      "CI/CD integration",
+      "Performance monitoring",
+      "Security scanning"
+    ],
+    "techStack": ["Node.js", "Express", "Vue.js", "Redis"],
+    "pricing": {
+      "model": "Tiered",
+      "startingPrice": "$15/month"
+    },
+    "metrics": {
+      "apis": "25,000+",
+      "tests": "1M+",
+      "developers": "15,000+"
+    }
+  },
+  {
+    "id": "future-mvps",
+    "name": "Future MVPs",
+    "shortDesc": "Upcoming innovative solutions currently in development and planning phases",
+    "longDesc": "Our Future MVPs represent the next generation of digital solutions currently in various stages of development. These innovative products are designed to address emerging market needs and leverage cutting-edge technologies to solve tomorrow's challenges today.",
+    "status": "Upcoming",
+    "category": "Innovation",
+    "tags": ["innovation", "mvp", "future", "development", "emerging-tech"],
+    "icon": "bi bi-lightbulb",
+    "image": "assets/img/products/future-mvps-hero.jpg",
+    "link": "products/future-mvps.html",
+    "externalLink": null,
+    "featured": true,
+    "features": [
+      "Blockchain integration",
+      "IoT connectivity",
+      "Advanced analytics",
+      "Voice interfaces",
+      "AR/VR capabilities",
+      "Edge computing",
+      "Quantum-ready architecture",
+      "Sustainable technology"
+    ],
+    "techStack": ["Various", "Emerging Technologies"],
+    "pricing": {
+      "model": "TBD",
+      "startingPrice": "Coming Soon"
+    },
+    "metrics": {
+      "concepts": "12+",
+      "prototypes": "5",
+      "patents": "3 pending"
+    }
+  },
+  {
+    "id": "dataflow",
+    "name": "DataFlow",
+    "shortDesc": "Advanced data pipeline and analytics platform for enterprise-scale operations",
+    "longDesc": "DataFlow provides enterprise-grade data processing and analytics capabilities with real-time streaming, batch processing, and advanced visualization tools.",
+    "status": "MVP",
+    "category": "Data Analytics",
+    "tags": ["data", "analytics", "pipeline", "enterprise", "visualization"],
+    "icon": "bi bi-graph-up",
+    "image": "assets/img/products/dataflow-hero.jpg",
+    "link": "products/dataflow.html",
+    "externalLink": "https://dataflow.figureaid.com",
+    "featured": false,
+    "features": [
+      "Real-time data streaming",
+      "Batch processing",
+      "Custom dashboards",
+      "Machine learning integration",
+      "Data governance",
+      "API connectivity",
+      "Automated reporting",
+      "Scalable architecture"
+    ],
+    "techStack": ["Apache Kafka", "Spark", "Elasticsearch", "Kubernetes"],
+    "pricing": {
+      "model": "Enterprise",
+      "startingPrice": "Contact Sales"
+    },
+    "metrics": {
+      "dataPoints": "1B+/day",
+      "clients": "50+",
+      "uptime": "99.95%"
+    }
+  },
+  {
+    "id": "cloudops",
+    "name": "CloudOps",
+    "shortDesc": "Intelligent cloud infrastructure management and optimization platform",
+    "longDesc": "CloudOps simplifies cloud infrastructure management with intelligent automation, cost optimization, and comprehensive monitoring across multiple cloud providers.",
+    "status": "Upcoming",
+    "category": "Cloud Infrastructure",
+    "tags": ["cloud", "infrastructure", "automation", "optimization", "monitoring"],
+    "icon": "bi bi-cloud",
+    "image": "assets/img/products/cloudops-hero.jpg",
+    "link": "products/cloudops.html",
+    "externalLink": null,
+    "featured": false,
+    "features": [
+      "Multi-cloud support",
+      "Cost optimization",
+      "Automated scaling",
+      "Security monitoring",
+      "Compliance tracking",
+      "Resource allocation",
+      "Performance analytics",
+      "Disaster recovery"
+    ],
+    "techStack": ["Terraform", "Kubernetes", "Prometheus", "Grafana"],
+    "pricing": {
+      "model": "Usage-based",
+      "startingPrice": "Coming Soon"
+    },
+    "metrics": {
+      "beta": "Q2 2024",
+      "providers": "5+",
+      "features": "50+"
+    }
+  }
+]
